@@ -1,0 +1,12 @@
+[user]
+	name = Rijwan Husain
+	email = husainrijwan2001@gmail.com
+[github]
+	token = ghp_xfkG5eLeT07M66CzfQnqe4NgJwZ5Ph4lf8B
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[core]
+	editor = code --wait
